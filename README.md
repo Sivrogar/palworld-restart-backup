@@ -1,2 +1,2 @@
 # palworld-restart-backup
-Script Attempting to autorestart a gaming service and backup to a secondary folder.
+Coding and Directions used to establish an Auto restart and backup for Palworld Server without RCON.
